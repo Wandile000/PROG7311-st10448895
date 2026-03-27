@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "Rit5EuiCeXQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\wzuke\\code\\ST10448895-GLMS\\ST10448895-PROG7311-Assignment\\CurrencyAPI\\CurrencyAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\wzuke\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\wzuke\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\wzuke\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
